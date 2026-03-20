@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: #fff;
+}
+
+/* Navbar */
+header {
+  background: #1a1a1a;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.logo span {
+  color: #8B0000;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 30px;
+}
+
+.nav-links li a {
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #8B0000;
+}
+
+/* Seção de Cards */
+.services {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.services .title {
+  font-size: 35px;
+  margin-bottom: 60px;
+}
+
+.serv-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  width: calc(33% - 20px);
+  background: #1a1a1a;
+  padding: 40px 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #333;
+}
+
+.card:hover {
+  background: #8B0000;
+  transform: translateY(-10px);
+}
+
+.card i {
+  font-size: 50px;
+  color: #8B0000;
+  transition: 0.3s;
+}
+
+.card:hover i {
+  color: #fff;
+}
+
+.card .text {
+  font-size: 22px;
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  padding: 40px 0;
+  text-align: center;
+  border-top: 2px solid #8B0000;
+}
+
+.footer-content span {
+  color: #8B0000;
+  font-weight: 500;
+}
+
+.socials {
+  margin-top: 20px;
+}
+
+.socials a {
+  color: #fff;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #8B0000;
+}
+
+/* Responsividade */
+@media (max-width: 991px) {
+  .card {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 700px) {
+  .card {
+    width: 100%;
+  }
+  .nav-links {
+    display: none;
+  }
+}
